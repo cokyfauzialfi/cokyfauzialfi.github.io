@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta-Analysis for Beginners – Book Review</title>
+<meta name="description" content="Slide Nasmedia Virtual Book Review (10 Desember 2026): Meta-Analysis for Beginners dengan Jamovi, oleh Coky Fauzi Alfi.">
+<meta property="og:title" content="Meta-Analysis for Beginners – Book Review">
+<meta property="og:image" content="assets/img/book-cover.jpg">
+<style>
+@font-face { font-family: 'Archivo Narrow'; src: url(assets/fonts/ArchivoNarrow-Regular.ttf); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'Archivo Narrow'; src: url(assets/fonts/ArchivoNarrow-Bold.ttf); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Archivo Narrow'; src: url(assets/fonts/ArchivoNarrow-Italic.ttf); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: 'Archivo Narrow'; src: url(assets/fonts/ArchivoNarrow-BoldItalic.ttf); font-weight: 700; font-style: italic; font-display: block; }
+@font-face { font-family: 'League Gothic'; src: url(assets/fonts/LeagueGothic-Regular.ttf); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'Amatic SC'; src: url(assets/fonts/AmaticSC-Regular.ttf); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'Amatic SC'; src: url(assets/fonts/AmaticSC-Bold.ttf); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Norwester'; src: url(assets/fonts/norwester.otf); font-display: block; }
+* { margin: 0; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; }
+</style>
+<link rel="stylesheet" href="assets/deck.css">
+<style>
+html, body { height: 100%; }
+body { background: #0f1617; overflow: hidden; }
+#stage { position: fixed; inset: 0; overflow: hidden; }
+#deck { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; box-shadow: 0 10px 40px rgba(0,0,0,.4); }
+#deck > section { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; isolation: isolate; }
+#deck > section:not(.on) { display: none; }
+.pg::after { content: none; }
+video.vid { cursor: pointer; background: #192325; }
+.ct a { color: inherit; text-decoration: none; border-bottom: 2px solid rgba(255,222,89,.5); }
+.ct a:hover { border-bottom-color: #FFDE59; }
+#bar { position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%); display: flex; align-items: center; gap: 4px;
+        background: rgba(25,35,37,.88); border-radius: 999px; padding: 4px; font: 15px/1 'Archivo Narrow', Arial, sans-serif;
+        color: #F5F6F3; transition: opacity .3s; z-index: 10; }
+#bar.idle { opacity: 0; pointer-events: none; }
+#bar button { all: unset; cursor: pointer; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; }
+#bar button:hover, #bar button:focus-visible { background: rgba(255,222,89,.25); }
+#bar svg { width: 20px; height: 20px; }
+#count { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<div id="stage">
+<main id="deck" aria-live="polite">
+<section id="cover" class="dark cover" data-transition="fade">
+<div class="cover-left">
+<p class="eyebrow fadein">NASMEDIA VIRTUAL BOOK REVIEW · 10 DESEMBER 2026</p>
+<h1 class="title rise" style="--i:1">Meta-Analysis</h1>
+<p class="script rise" style="--i:2">For Beginners</p>
+<p class="sub rise" style="--i:3">A practical guide for conducting a meta-analysis study using Jamovi – open statistical software for desktop</p>
+<p class="meta rise" style="--i:4">Bedah buku &amp; simulasi praktis bersama penulis</p>
+</div>
+<img class="cover-photo fadein" style="--i:2" src="assets/img/harbor-tall.jpg" alt="Mercusuar, kapal layar, dan gedung-gedung kaca di tepi pelabuhan; foto sampul buku karya penulis">
+<div class="author-band rise" style="--i:4"><p class="author">Coky Fauzi Alfi, S.E., M.M., Ph.D.</p></div>
+</section>
+<section id="agenda">
+<div class="head">
+<p class="eyebrow">AGENDA · 50 MENIT</p>
+<h2>Apa yang akan kita bahas</h2>
+</div>
+<div class="agenda">
+<div class="ag-row rise" style="--i:1"><p class="ag-n">01</p><p class="ag-t">Mengapa buku ini ditulis &amp; peta isinya</p><p class="ag-m">6 menit</p></div>
+<div class="ag-row rise" style="--i:2"><p class="ag-n">02</p><p class="ag-t">Konsep dasar meta-analisis</p><p class="ag-m">15 menit</p></div>
+<div class="ag-row rise" style="--i:3"><p class="ag-n">03</p><p class="ag-t">Demo Jamovi: dari data ke forest plot</p><p class="ag-m">20 menit</p></div>
+<div class="ag-row rise" style="--i:4"><p class="ag-n">04</p><p class="ag-t">Tips publikasi &amp; kesalahan umum</p><p class="ag-m">7 menit</p></div>
+<div class="ag-row ag-end rise" style="--i:5"><p class="ag-n">05</p><p class="ag-t">Rangkuman, lalu tanya jawab</p><p class="ag-m">2 menit</p></div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">2</p></div>
+</section>
+<section id="why">
+<div class="head">
+<p class="eyebrow">01 · MENGAPA BUKU INI</p>
+<h2>Banyak yang tertarik, banyak pula yang tersendat</h2>
+</div>
+<div class="duo">
+<div class="pair rise" style="--i:1">
+<div class="prob"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><p class="pl">HAMBATAN</p><p class="k2">Statistiknya terasa rumit</p></div>
+<div class="sol"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg><p class="pl">DI BUKU</p><p class="k2">Langkah demi langkah, dengan hitungan manual</p></div>
+</div>
+<div class="pair rise" style="--i:2">
+<div class="prob"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 14.5v2.5"/></svg><p class="pl">HAMBATAN</p><p class="k2">Software mahal atau harus coding</p></div>
+<div class="sol"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.6 2.7 3.8 6 3.8 9.5s-1.2 6.8-3.8 9.5c-2.6-2.7-3.8-6-3.8-9.5s1.2-6.8 3.8-9.5z"/></svg><p class="pl">DI BUKU</p><p class="k2">Jamovi: gratis dan point-and-click</p></div>
+</div>
+<div class="pair rise" style="--i:3">
+<div class="prob"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="M15.6 15.6l5.4 5.4"/></svg><p class="pl">HAMBATAN</p><p class="k2">Alur kerja jarang diajarkan utuh</p></div>
+<div class="sol"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 4.8A1.8 1.8 0 0 1 6.3 3H19.5v14.5H6.3a1.8 1.8 0 0 0-1.8 1.8z"/><path d="M4.5 19.3A1.8 1.8 0 0 0 6.3 21h13.2v-3.5"/></svg><p class="pl">DI BUKU</p><p class="k2">Delapan bab, dari kriteria hingga publikasi</p></div>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">3</p></div>
+</section>
+<section id="papers">
+<div class="head">
+<p class="eyebrow">01 · MENGAPA BUKU INI</p>
+<h2>Sudah teruji: dua meta-analisis terbit</h2>
+</div>
+<div class="cards c2">
+<div class="card rise" style="--i:1">
+<p class="tag">INTERNATIONAL JOURNAL OF BANKING &amp; FINANCE · 2023</p>
+<h3>Religiositas dan perilaku menabung</h3>
+<div class="stats">
+<div class="stat"><p class="num">11</p><p class="lbl">studi · N = 1.063</p></div>
+<div class="stat"><p class="num">0,30</p><p class="lbl">efek gabungan, lemah</p></div>
+<div class="stat"><p class="num">89%</p><p class="lbl">I², heterogenitas tinggi</p></div>
+</div>
+<p class="txt">Jamovi (modul MAJOR), plus diagnostik outlier.</p>
+<p class="cite">Alfi, C. F. (2023). A meta-analysis of the relationship between religiosity and saving behaviour. <i>International Journal of Banking and Finance, 18</i>(1), 67–94. https://doi.org/10.32890/ijbf2023.18.1.4</p>
+</div>
+<div class="card rise" style="--i:2">
+<p class="tag">JOURNAL OF ACCOUNTING LITERATURE · 2025</p>
+<h3>Karakteristik dewan dan emisi karbon</h3>
+<div class="stats">
+<div class="stat"><p class="num">22</p><p class="lbl">studi · N = 10.400</p></div>
+<div class="stat"><p class="num">0,20–0,28</p><p class="lbl">r untuk tiga karakteristik</p></div>
+<div class="stat"><p class="num">80–87%</p><p class="lbl">I², lalu analisis subgrup</p></div>
+</div>
+<p class="txt">Tiga meta-analisis: ukuran, independensi, gender.</p>
+<p class="cite">Alfi, C. F., Mohamad, M., &amp; Hussainey, K. (2025). Unveiling the hidden symphony: Board dynamics and carbon emission disclosure – a meta-analysis study in the realm of developed markets. <i>Journal of Accounting Literature, 47</i>(2), 404–432. https://doi.org/10.1108/JAL-07-2023-0126</p>
+</div>
+</div>
+<p class="note rise" style="--i:3">Heterogenitas tinggi bukan akhir cerita: laporkan, cari sumbernya, lalu bahas.</p>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">4</p></div>
+</section>
+<section id="bookmap">
+<div class="head">
+<p class="eyebrow">01 · PETA ISI BUKU</p>
+<h2>Delapan bab, mengikuti alur kerja meta-analisis</h2>
+</div>
+<div class="spacer"></div>
+<div class="map fadein" style="--i:1">
+<div class="phase" style="flex:1">
+<p class="ph">FONDASI</p>
+<div class="nodes">
+<div class="node"><div class="rail"><div class="ln off"></div><div class="dot"><p class="dotn">1</p></div><div class="ln"></div></div><p class="nl">Introduction</p></div>
+</div>
+</div>
+<div class="phase" style="flex:3">
+<p class="ph">MENGUMPULKAN STUDI</p>
+<div class="nodes">
+<div class="node"><div class="rail"><div class="ln"></div><div class="dot"><p class="dotn">2</p></div><div class="ln"></div></div><p class="nl">Inclusion &amp; Exclusion</p></div>
+<div class="node"><div class="rail"><div class="ln"></div><div class="dot"><p class="dotn">3</p></div><div class="ln"></div></div><p class="nl">Search &amp; Screening</p></div>
+<div class="node"><div class="rail"><div class="ln"></div><div class="dot"><p class="dotn">4</p></div><div class="ln"></div></div><p class="nl">Data Extraction</p></div>
+</div>
+</div>
+<div class="phase" style="flex:3">
+<p class="ph">MENGANALISIS</p>
+<div class="nodes">
+<div class="node"><div class="rail"><div class="ln"></div><div class="dot hi"><p class="dotn">5</p></div><div class="ln"></div></div><p class="nl">Data Synthesis</p></div>
+<div class="node"><div class="rail"><div class="ln"></div><div class="dot hi"><p class="dotn">6</p></div><div class="ln"></div></div><p class="nl">Jamovi for Synthesis</p></div>
+<div class="node"><div class="rail"><div class="ln"></div><div class="dot"><p class="dotn">7</p></div><div class="ln"></div></div><p class="nl">Sensitivity Analysis</p></div>
+</div>
+</div>
+<div class="phase" style="flex:1">
+<p class="ph">MENERBITKAN</p>
+<div class="nodes">
+<div class="node"><div class="rail"><div class="ln"></div><div class="dot"><p class="dotn">8</p></div><div class="ln off"></div></div><p class="nl">Publish Your Paper!</p></div>
+</div>
+</div>
+</div>
+<div class="spacer"></div>
+<p class="note rise" style="--i:2">Bab 5 menghitung secara manual, Bab 6 mengulangnya di Jamovi: hasilnya sama.</p>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">5</p></div>
+</section>
+<section id="div-konsep" class="dark divider">
+<img class="bg" src="assets/img/harbor-wide.jpg" alt="">
+<div class="shade"></div>
+<div class="band"></div>
+<p class="bignum fadein">02</p>
+<div class="dtext">
+<h1 class="rise" style="--i:1">Konsep dasar meta-analisis</h1>
+<p class="dsc rise" style="--i:2">Dari pertanyaan riset ke ukuran efek, model, heterogenitas, dan bias publikasi.</p>
+</div>
+</section>
+<section id="slr-ma">
+<div class="head">
+<p class="eyebrow">02 · KONSEP DASAR</p>
+<h2>Systematic literature review dan meta-analisis</h2>
+</div>
+<div class="venn-row">
+<div class="venn fadein" style="--i:1">
+<svg style="position:absolute; left:0; top:0" aria-label="Lingkaran besar SLR memuat lingkaran kecil meta-analisis di dalamnya" width="760" height="560" viewBox="0 0 760 560" xmlns="http://www.w3.org/2000/svg">
+<circle cx="360" cy="280" r="270" fill="#E8EBE6" stroke="#5A6669" stroke-width="3"/>
+<circle cx="430" cy="330" r="175" fill="#076ABF"/>
+</svg>
+<p class="vl vl1" style="left:200px; top:52px; width:320px">SLR</p>
+<p class="vl vl2" style="left:260px; top:309px; width:340px">Meta-analisis</p>
+</div>
+<div class="vlegend">
+<div class="vitem rise" style="--i:2"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 4.8A1.8 1.8 0 0 1 6.3 3H19.5v14.5H6.3a1.8 1.8 0 0 0-1.8 1.8z"/><path d="M4.5 19.3A1.8 1.8 0 0 0 6.3 21h13.2v-3.5"/></svg><div class="vtext"><h3>Systematic literature review</h3><p class="txt">Narasi: tema, tabel ringkasan, celah riset.</p></div></div>
+<div class="vitem rise" style="--i:3"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5v17h17"/><path d="M8 16.5v-5M12.5 16.5V7.5M17 16.5v-7"/></svg><div class="vtext"><h3>Meta-analisis</h3><p class="txt">Angka: estimasi gabungan, 95% CI, forest plot.</p></div></div>
+<p class="note rise" style="--i:4">Setiap meta-analisis berdiri di atas SLR, tetapi tidak setiap SLR bisa menjadi meta-analisis.</p>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">7</p></div>
+</section>
+<section id="pico">
+<div class="head">
+<p class="eyebrow">02 · KONSEP DASAR</p>
+<h2>Mulai dari pertanyaan riset yang jelas</h2>
+</div>
+<p class="note">Contoh dari Bab 2: “Seberapa efektif program pelatihan karyawan dalam meningkatkan produktivitas di tempat kerja?”</p>
+<div class="split">
+<div class="pico">
+<div class="pico-row rise" style="--i:1"><p class="letter">P</p><div class="pico-t"><p class="lbl">Populasi</p><p class="val">Karyawan di tempat kerja</p></div></div>
+<div class="pico-row rise" style="--i:2"><p class="letter">I</p><div class="pico-t"><p class="lbl">Intervensi</p><p class="val">Program pelatihan karyawan</p></div></div>
+<div class="pico-row rise" style="--i:3"><p class="letter">C</p><div class="pico-t"><p class="lbl">Pembanding</p><p class="val">Tanpa pelatihan atau pelatihan lain</p></div></div>
+<div class="pico-row rise" style="--i:4"><p class="letter">O</p><div class="pico-t"><p class="lbl">Outcome</p><p class="val">Produktivitas kerja</p></div></div>
+</div>
+<div class="bal rise" style="--i:3">
+<p class="tg">JAGA KESEIMBANGAN KRITERIA</p>
+<div class="bal-bar">
+<p class="bz">Terlalu ketat</p>
+<p class="bz mid">Seimbang</p>
+<p class="bz">Terlalu longgar</p>
+</div>
+<div class="bal-cons">
+<div class="bc"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><p class="txt">Studi sedikit, rawan bias publikasi</p></div>
+<div class="bc"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><p class="txt">Selaras dengan pertanyaan riset</p></div>
+<div class="bc"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><p class="txt">Studi berkualitas rendah ikut masuk</p></div>
+</div>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">8</p></div>
+</section>
+<section id="effsize">
+<div class="head">
+<p class="eyebrow">02 · KONSEP DASAR</p>
+<h2>Enam jenis meta-analisis, enam jenis data</h2>
+</div>
+<div class="spacer"></div>
+<div class="cards c3">
+<div class="card tight es rise" style="--i:1"><p class="sym">r</p><div class="es-t"><h3>Korelasi</h3><p class="dt">r dan n</p></div></div>
+<div class="card tight es rise" style="--i:2"><p class="sym">OR</p><div class="es-t"><h3>Dikotomus</h3><p class="dt">kejadian per kelompok</p></div></div>
+<div class="card tight es rise" style="--i:3"><p class="sym">d · g</p><div class="es-t"><h3>Effect size</h3><p class="dt">d atau g, dan n</p></div></div>
+<div class="card tight es rise" style="--i:4"><p class="sym">MD</p><div class="es-t"><h3>Beda rata-rata</h3><p class="dt">mean, SD, n per kelompok</p></div></div>
+<div class="card tight es rise" style="--i:5"><p class="sym">p</p><div class="es-t"><h3>Proporsi</h3><p class="dt">kejadian dan n</p></div></div>
+<div class="card tight es rise" style="--i:6"><p class="sym">α</p><div class="es-t"><h3>Reliabilitas</h3><p class="dt">α, n, jumlah item</p></div></div>
+</div>
+<p class="note">Bobot = 1 / varians: studi yang lebih presisi berpengaruh lebih besar.</p>
+<div class="spacer"></div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">9</p></div>
+</section>
+<section id="models">
+<div class="head">
+<p class="eyebrow">02 · KONSEP DASAR</p>
+<h2>Fixed effect atau random effects?</h2>
+</div>
+<div class="spacer"></div>
+<div class="cards c2">
+<div class="card rise" style="--i:1">
+<svg class="ill" aria-label="Fixed effect: semua studi tersebar di sekitar satu efek sebenarnya" width="730" height="220" viewBox="0 0 730 220" xmlns="http://www.w3.org/2000/svg">
+<line x1="40" y1="200" x2="698" y2="200" stroke="#D5DAD5" stroke-width="3"/>
+<path d="M 229 200 C 292 200, 320 40, 369 40 C 418 40, 446 200, 509 200 Z" fill="#E3ECF4" stroke="#076ABF" stroke-width="3"/>
+<line x1="369" y1="20" x2="369" y2="200" stroke="#192325" stroke-width="3" stroke-dasharray="8 8"/>
+<g fill="#192325">
+<circle cx="318" cy="176" r="9"/>
+<circle cx="346" cy="176" r="9"/>
+<circle cx="380" cy="176" r="9"/>
+<circle cx="404" cy="176" r="9"/>
+<circle cx="428" cy="176" r="9"/>
+</g>
+</svg>
+<h3>Fixed effect: satu efek sebenarnya</h3>
+<p class="txt">Beda antarstudi hanya sampling error.</p>
+</div>
+<div class="card rise" style="--i:2">
+<svg class="ill" aria-label="Random effects: tiap studi punya efek sebenarnya sendiri, tersebar di sekitar rata-rata" width="730" height="220" viewBox="0 0 730 220" xmlns="http://www.w3.org/2000/svg">
+<line x1="40" y1="200" x2="698" y2="200" stroke="#D5DAD5" stroke-width="3"/>
+<path d="M 69 200 C 204 200, 264 120, 369 120 C 474 120, 534 200, 669 200 Z" fill="#E8EBE6" stroke="#5A6669" stroke-width="3" stroke-dasharray="10 8"/>
+<g fill="#E3ECF4" stroke="#076ABF" stroke-width="3">
+<path d="M 170 200 C 197 200, 209 60, 230 60 C 251 60, 263 200, 290 200 Z"/>
+<path d="M 260 200 C 287 200, 299 60, 320 60 C 341 60, 353 200, 380 200 Z"/>
+<path d="M 370 200 C 397 200, 409 60, 430 60 C 451 60, 463 200, 490 200 Z"/>
+<path d="M 460 200 C 487 200, 499 60, 520 60 C 541 60, 553 200, 580 200 Z"/>
+</g>
+<g fill="#192325">
+<circle cx="226" cy="176" r="9"/>
+<circle cx="324" cy="176" r="9"/>
+<circle cx="434" cy="176" r="9"/>
+<circle cx="516" cy="176" r="9"/>
+</g>
+</svg>
+<h3>Random effects: efeknya bervariasi</h3>
+<p class="txt">Variasi antarstudi diestimasi sebagai τ²; CI lebih lebar.</p>
+</div>
+</div>
+<p class="note">Heterogenitas rendah: fixed effect. Heterogenitas besar: random effects.</p>
+<div class="spacer"></div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">10</p></div>
+</section>
+<section id="hetero">
+<div class="head">
+<p class="eyebrow">02 · KONSEP DASAR</p>
+<h2>Heterogenitas: seberapa berbeda hasil antarstudi?</h2>
+</div>
+<div class="cards c3">
+<div class="card tight rise" style="--i:1"><h3 class="sym">Q</h3><p class="txt">Apakah semua studi sama?</p></div>
+<div class="card tight rise" style="--i:2"><h3 class="sym">I²</h3><p class="txt">Berapa persen variasi yang nyata?</p></div>
+<div class="card tight rise" style="--i:3"><h3 class="sym">τ²</h3><p class="txt">Seberapa besar varians antarstudi?</p></div>
+</div>
+<div class="scale rise" style="--i:4">
+<div class="bar">
+<div class="seg s1"><p>0–30%<br>mungkin tidak penting</p></div>
+<div class="seg s2"><p>30–50%<br>sedang</p></div>
+<div class="seg s3"><p>50–70%<br>substansial</p></div>
+<div class="seg s4"><p>70–100%<br>sangat besar</p></div>
+</div>
+<p class="cap">Interpretasi I² menurut Tabel 5-1 dalam buku.</p>
+</div>
+<p class="note">I² tinggi bukan akhir cerita: telusuri sumbernya lewat analisis subgrup.</p>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">11</p></div>
+</section>
+<section id="pubbias">
+<div class="head">
+<p class="eyebrow">02 · KONSEP DASAR</p>
+<h2>Bias publikasi: studi yang “hilang”</h2>
+</div>
+<div class="fig-row">
+<div class="fig2 fadein" style="--i:1">
+<svg aria-label="Funnel plot asimetris: studi kecil dengan efek rendah tidak ada di kiri bawah; lingkaran biru menandai studi yang diimputasi trim-and-fill" width="680" height="480" viewBox="0 0 680 480" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="680" height="480" fill="#FCFCFA"/>
+<line x1="360" y1="20" x2="110" y2="440" stroke="#5A6669" stroke-width="2" stroke-dasharray="8 8"/>
+<line x1="360" y1="20" x2="610" y2="440" stroke="#5A6669" stroke-width="2" stroke-dasharray="8 8"/>
+<line x1="360" y1="20" x2="360" y2="440" stroke="#192325" stroke-width="3"/>
+<line x1="60" y1="460" x2="660" y2="460" stroke="#5A6669" stroke-width="2"/>
+<g fill="#192325">
+<circle cx="352" cy="60" r="9"/>
+<circle cx="372" cy="78" r="9"/>
+<circle cx="342" cy="104" r="9"/>
+<circle cx="380" cy="122" r="9"/>
+<circle cx="366" cy="144" r="9"/>
+<circle cx="394" cy="176" r="9"/>
+<circle cx="346" cy="204" r="9"/>
+<circle cx="410" cy="212" r="9"/>
+<circle cx="430" cy="256" r="9"/>
+<circle cx="390" cy="274" r="9"/>
+<circle cx="458" cy="308" r="9"/>
+<circle cx="420" cy="334" r="9"/>
+<circle cx="498" cy="368" r="9"/>
+<circle cx="468" cy="386" r="9"/>
+<circle cx="536" cy="404" r="9"/>
+</g>
+<g fill="none" stroke="#076ABF" stroke-width="3">
+<circle cx="262" cy="308" r="9"/>
+<circle cx="300" cy="334" r="9"/>
+<circle cx="222" cy="368" r="9"/>
+<circle cx="252" cy="386" r="9"/>
+<circle cx="184" cy="404" r="9"/>
+</g>
+</svg>
+<p class="cap">Sumbu X: effect size. Sumbu Y: presisi (makin atas makin presisi). Titik gelap = studi teramati; lingkaran biru = studi “hilang” hasil imputasi trim-and-fill.</p>
+</div>
+<div class="rows">
+<div class="row rise" style="--i:1"><p class="txt"><b>Funnel plot</b> — cek simetri secara visual</p></div>
+<div class="row rise" style="--i:2"><p class="txt"><b>Uji Egger</b> — regresi untuk menguji asimetri funnel</p></div>
+<div class="row rise" style="--i:3"><p class="txt"><b>Fail-safe N</b> — berapa studi nol yang dibutuhkan untuk membatalkan hasil</p></div>
+<div class="row rise" style="--i:4"><p class="txt"><b>Kendall’s tau</b> — korelasi peringkat effect size dan standard error</p></div>
+<div class="row rise" style="--i:5"><p class="txt"><b>Trim-and-fill</b> — koreksi efek bila funnel asimetris (Bab 7)</p></div>
+<p class="note rise" style="--i:6">Tidak ada uji yang sempurna: laporkan beberapa, lalu bahas.</p>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">12</p></div>
+</section>
+<section id="div-demo" class="dark divider">
+<img class="bg" src="assets/img/harbor-wide.jpg" alt="">
+<div class="shade"></div>
+<div class="band"></div>
+<p class="bignum fadein">03</p>
+<div class="dtext">
+<h1 class="rise" style="--i:1">Demo: meta-analisis dengan Jamovi</h1>
+<p class="dsc rise" style="--i:2">Dari input data sampai membaca forest plot, funnel plot, dan uji bias publikasi.</p>
+</div>
+</section>
+<section id="jamovi">
+<div class="head">
+<p class="eyebrow">03 · DEMO JAMOVI</p>
+<h2>Mengapa Jamovi?</h2>
+</div>
+<div class="spacer"></div>
+<div class="cards c4">
+<div class="card rise" style="--i:1"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.6 2.7 3.8 6 3.8 9.5s-1.2 6.8-3.8 9.5c-2.6-2.7-3.8-6-3.8-9.5s1.2-6.8 3.8-9.5z"/></svg><h3>Gratis &amp; open-source</h3><p class="txt">Tanpa lisensi berbayar.</p></div>
+<div class="card rise" style="--i:2"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6.5"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg><h3>Point-and-click</h3><p class="txt">Seperti spreadsheet; hasil real-time.</p></div>
+<div class="card rise" style="--i:3"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg><h3>Dibangun di atas R</h3><p class="txt">Modul MAJOR: enam jenis data.</p></div>
+<div class="card rise" style="--i:4"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg><h3>Satu file .omv</h3><p class="txt">Data, analisis, dan hasil bersama.</p></div>
+</div>
+<div class="links rise" style="--i:5">
+<div class="lk"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5c2.6 2.7 3.8 6 3.8 9.5s-1.2 6.8-3.8 9.5c-2.6-2.7-3.8-6-3.8-9.5s1.2-6.8 3.8-9.5z"/></svg><p class="lt"><span class="tg">WEBSITE</span><br><a target="_blank" rel="noopener" href="https://www.jamovi.org/">www.jamovi.org</a></p></div>
+<div class="lk"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.3-3.3a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.3 3.3a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><p class="lt"><span class="tg">UNDUH</span><br><a target="_blank" rel="noopener" href="https://www.jamovi.org/download.html">www.jamovi.org/download.html</a></p></div>
+</div>
+<div class="spacer"></div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">14</p></div>
+</section>
+<section id="steps" style="gap:28px">
+<div class="head">
+<p class="eyebrow">03 · DEMO JAMOVI</p>
+<h2>Enam langkah di Jamovi</h2>
+</div>
+<div class="fig-row">
+<video class="vid fadein" style="--i:1" src="assets/media/steps.mp4" poster="assets/media/steps-still.jpg" aria-label="Animasi enam langkah di Jamovi Cloud: masuk ke cloud.jamovi.org, pasang modul MAJOR, buka file .omv, pilih analisis, atur model, dan baca hasil" muted loop playsinline preload="metadata"></video>
+<div class="keys">
+<div class="key rise" style="--i:1"><p class="kn">1</p><p class="txt"><b>Buka Jamovi Cloud</b><br>cloud.jamovi.org</p></div>
+<div class="key rise" style="--i:2"><p class="kn">2</p><p class="txt"><b>Tambah MAJOR</b><br>Modules → jamovi library</p></div>
+<div class="key rise" style="--i:3"><p class="kn">3</p><p class="txt"><b>Buka data</b><br>☰ → Open → file .omv</p></div>
+<div class="key rise" style="--i:4"><p class="kn">4</p><p class="txt"><b>Pilih analisis</b><br>MAJOR → Correlation (r, N)</p></div>
+<div class="key rise" style="--i:5"><p class="kn">5</p><p class="txt"><b>Atur model</b><br>DerSimonian-Laird · Fisher z</p></div>
+<div class="key rise" style="--i:6"><p class="kn">6</p><p class="txt"><b>Baca hasil</b><br>Panel kanan, real-time</p></div>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">15</p></div>
+</section>
+<section id="data" style="gap:28px">
+<div class="head">
+<p class="eyebrow">03 · DEMO JAMOVI</p>
+<h2>Data demo: kinerja lingkungan dan kinerja keuangan</h2>
+</div>
+<div class="fig-row">
+<video class="vid fadein" style="--i:1" src="assets/media/data.mp4" poster="assets/media/data-still.jpg" aria-label="Animasi Jamovi Cloud: mengatur variabel A, B, dan C, lalu mengisi data 10 studi" muted loop playsinline preload="metadata"></video>
+<div class="keys">
+<div class="key rise" style="--i:1"><p class="kn">1</p><p class="txt"><b>A</b> → Nominal · Text: label tiap studi</p></div>
+<div class="key rise" style="--i:2"><p class="kn">2</p><p class="txt"><b>B</b> → Continuous · Decimal: korelasi r</p></div>
+<div class="key rise" style="--i:3"><p class="kn">3</p><p class="txt"><b>C</b> → Continuous · Integer: ukuran sampel n</p></div>
+<div class="key rise" style="--i:4"><p class="kn">4</p><p class="txt"><b>1 baris = 1 studi</b>: 10 studi, N = 1.550</p></div>
+<div class="key rise" style="--i:5"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 4.8A1.8 1.8 0 0 1 6.3 3H19.5v14.5H6.3a1.8 1.8 0 0 0-1.8 1.8z"/><path d="M4.5 19.3A1.8 1.8 0 0 0 6.3 21h13.2v-3.5"/></svg><p class="txt">Catat sumber tiap angka</p></div>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">16</p></div>
+</section>
+<section id="forest" style="gap:28px">
+<div class="head">
+<p class="eyebrow">03 · DEMO JAMOVI</p>
+<h2>Membaca forest plot</h2>
+</div>
+<div class="fig-row">
+<video class="vid fadein" style="--i:1" src="assets/media/forest.mp4" poster="assets/media/forest-still.jpg" aria-label="Animasi Jamovi Cloud: menu MAJOR, pengisian B, C, dan A ke kotak analisis, opsi Plots, lalu forest plot 10 studi dengan lima bagian yang ditandai" muted loop playsinline preload="metadata"></video>
+<div class="keys">
+<div class="key rise" style="--i:1"><p class="kn">1</p><p class="txt">Setiap baris adalah satu studi (penulis, tahun).</p></div>
+<div class="key rise" style="--i:2"><p class="kn">2</p><p class="txt">Kotak = effect size studi; makin besar kotak, makin besar bobotnya.</p></div>
+<div class="key rise" style="--i:3"><p class="kn">3</p><p class="txt">Garis horizontal = interval kepercayaan 95%.</p></div>
+<div class="key rise" style="--i:4"><p class="kn">4</p><p class="txt">Garis putus-putus = tidak ada efek; CI yang memotongnya tidak signifikan (5%).</p></div>
+<div class="key rise" style="--i:5"><p class="kn">5</p><p class="txt">Diamond = estimasi gabungan; lebarnya adalah 95% CI.</p></div>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">17</p></div>
+</section>
+<section id="output" style="gap:28px">
+<div class="head">
+<p class="eyebrow">03 · DEMO JAMOVI</p>
+<h2>Lima hal yang wajib dibaca di output</h2>
+</div>
+<div class="fig-row">
+<video class="vid fadein" style="--i:1" src="assets/media/output.mp4" poster="assets/media/output-still.jpg" aria-label="Animasi output Jamovi Cloud: estimasi, nilai p, I², tau², lalu uji bias publikasi dan funnel plot" muted loop playsinline preload="metadata"></video>
+<div class="keys">
+<div class="key rise" style="--i:1"><p class="kn">1</p><p class="txt"><b>Seberapa besar?</b> Estimasi + 95% CI (skala z) → r = 0.43 [0.36, 0.50]</p></div>
+<div class="key rise" style="--i:2"><p class="kn">2</p><p class="txt"><b>Nyata?</b> p &lt; .05 berarti berbeda dari nol</p></div>
+<div class="key rise" style="--i:3"><p class="kn">3</p><p class="txt"><b>Seberapa beragam?</b> I² 65%: substansial</p></div>
+<div class="key rise" style="--i:4"><p class="kn">4</p><p class="txt"><b>Varians antarstudi</b> τ² untuk model random effects</p></div>
+<div class="key rise" style="--i:5"><p class="kn">5</p><p class="txt"><b>Ada studi hilang?</b> Fail-safe N, Egger, funnel plot</p></div>
+</div>
+</div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">18</p></div>
+</section>
+<section id="div-pub" class="dark divider">
+<img class="bg" src="assets/img/harbor-wide.jpg" alt="">
+<div class="shade"></div>
+<div class="band"></div>
+<p class="bignum fadein">04</p>
+<div class="dtext">
+<h1 class="rise" style="--i:1">Dari analisis ke publikasi</h1>
+<p class="dsc rise" style="--i:2">Kesalahan umum pemula dan paket naskah yang siap dikirim ke jurnal bereputasi.</p>
+</div>
+</section>
+<section id="mistakes">
+<div class="head">
+<p class="eyebrow">04 · TIPS PUBLIKASI</p>
+<h2>Enam kesalahan umum pemula</h2>
+</div>
+<div class="spacer"></div>
+<div class="cards c3">
+<div class="card tile rise" style="--i:1"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><div class="tile-t"><h3>Kriteria tak didaftarkan</h3><p class="txt">→ Daftarkan protokol dulu</p></div></div>
+<div class="card tile rise" style="--i:2"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><div class="tile-t"><h3>Kriteria terlalu luas</h3><p class="txt">→ Uji dengan pilot search</p></div></div>
+<div class="card tile rise" style="--i:3"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><div class="tile-t"><h3>Kualitas diabaikan</h3><p class="txt">→ Nilai risiko bias</p></div></div>
+<div class="card tile rise" style="--i:4"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><div class="tile-t"><h3>Publikasi ganda</h3><p class="txt">→ Satu sampel, satu kali</p></div></div>
+<div class="card tile rise" style="--i:5"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><div class="tile-t"><h3>Literatur abu-abu dibuang</h3><p class="txt">→ Pertimbangkan tesis</p></div></div>
+<div class="card tile rise" style="--i:6"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2L2.5 20h19z"/><path d="M12 9.5v4.5"/><path d="M12 17.2v.3"/></svg><div class="tile-t"><h3>Bias tidak diuji</h3><p class="txt">→ Funnel plot dan Egger</p></div></div>
+</div>
+<div class="spacer"></div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">20</p></div>
+</section>
+<section id="reviewer">
+<div class="head">
+<p class="eyebrow">04 · TIPS PUBLIKASI</p>
+<h2>Yang ditanyakan reviewer kepada kami</h2>
+</div>
+<div class="chat">
+<div class="qa">
+<div class="who"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16v11.5H10l-6 4.5z"/><path d="M8 9h8M8 12.5h5"/></svg><p class="tg">REVIEWER BERTANYA</p></div>
+<div class="who"><svg class="ico-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><p class="tg">KAMI MENAMBAHKAN</p></div>
+</div>
+<div class="qa rise" style="--i:1"><p class="bq">Mengapa tanpa Web of Science?</p><p class="ba">Alasan memilih Scopus, dengan rujukan</p></div>
+<div class="qa rise" style="--i:2"><p class="bq">Apa arti praktis rentang 95% CI?</p><p class="ba">Tafsiran batas bawah dan atas</p></div>
+<div class="qa rise" style="--i:3"><p class="bq">Dari mana heterogenitasnya?</p><p class="ba">Analisis subgrup: I² turun</p></div>
+<div class="qa rise" style="--i:4"><p class="bq">Bagaimana studi yang tak signifikan?</p><p class="ba">Pembahasan studi yang CI-nya memotong nol</p></div>
+</div>
+<p class="note rise" style="--i:5">Tak satu pun soal hitungan. Semuanya soal alasan dan makna.</p>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">21</p></div>
+</section>
+<section id="checklist">
+<div class="head">
+<p class="eyebrow">04 · TIPS PUBLIKASI</p>
+<h2>Paket naskah yang siap dikirim</h2>
+</div>
+<div class="spacer"></div>
+<div class="cards c3">
+<div class="card tile big rise" style="--i:1"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><div class="tile-t"><h3>Judul yang eksplisit</h3></div></div>
+<div class="card tile big rise" style="--i:2"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><div class="tile-t"><h3>Diagram alir PRISMA</h3></div></div>
+<div class="card tile big rise" style="--i:3"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><div class="tile-t"><h3>Strategi pencarian lengkap</h3></div></div>
+<div class="card tile big rise" style="--i:4"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><div class="tile-t"><h3>Tabel karakteristik studi</h3></div></div>
+<div class="card tile big rise" style="--i:5"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><div class="tile-t"><h3>Risiko bias</h3></div></div>
+<div class="card tile big rise" style="--i:6"><svg class="ico-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.8 12.4l2.8 2.8 5.6-5.8"/></svg><div class="tile-t"><h3>Analisis sensitivitas</h3></div></div>
+</div>
+<div class="spacer"></div>
+<div class="foot"><p>Meta-Analysis for Beginners · Nasmedia Virtual Book Review</p><p class="pg">22</p></div>
+</section>
+<section id="statement" class="sun">
+<p class="eyebrow fadein">RANGKUMAN</p>
+<h1 class="rise" style="--i:1">Pertanyaan yang tajam, data yang rapi, alat yang gratis.</h1>
+<p class="rise" style="--i:2">Dengan ketiganya, meta-analisis yang layak terbit bisa dimulai hari ini, bahkan oleh pemula.</p>
+</section>
+<section id="closing" class="dark closing">
+<div class="band"></div>
+<div class="closing-text">
+<p class="eyebrow fadein">SESI TANYA JAWAB</p>
+<p class="script rise" style="--i:1">Terima kasih</p>
+<div class="dcards">
+<div class="dcard rise" style="--i:2"><p class="tag">PEMESANAN BUKU</p><p class="val2">Kontak CS Nasmedia atau email Penulis</p></div>
+<div class="dcard rise" style="--i:3"><p class="tag">KONTAK PENULIS</p>
+<div class="contacts">
+<p class="ct"><span class="ck">EMAIL</span><a href="mailto:coky.fauzi.alfi@gmail.com" target="_blank" rel="noopener">coky.fauzi.alfi@gmail.com</a></p>
+<p class="ct"><span class="ck">WEBSITE</span><a target="_blank" rel="noopener" href="https://cokyfauzialfi.github.io" target="_blank" rel="noopener">cokyfauzialfi.github.io</a></p>
+<p class="ct"><span class="ck">LINKEDIN</span><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/cokyfauzialfi" target="_blank" rel="noopener">in/cokyfauzialfi</a></p>
+<p class="ct"><span class="ck">YOUTUBE</span><a target="_blank" rel="noopener" href="https://www.youtube.com/@DR_COKY" target="_blank" rel="noopener">@DR_COKY</a></p>
+<p class="ct"><span class="ck">TIKTOK</span><a target="_blank" rel="noopener" href="https://www.tiktok.com/@coky.fauzi.alfi" target="_blank" rel="noopener">@coky.fauzi.alfi</a></p>
+<p class="ct"><span class="ck">FACEBOOK</span><a target="_blank" rel="noopener" href="https://www.facebook.com/cokyfauzi.alfi" target="_blank" rel="noopener">cokyfauzi.alfi</a></p>
+</div>
+</div>
+</div>
+</div>
+<img class="book fadein" style="--i:2" src="assets/img/book-cover.jpg" alt="Sampul buku Meta-Analysis for Beginners karya Coky Fauzi Alfi">
+</section>
+</main>
+</div>
+<nav id="bar" aria-label="Navigasi slide">
+<button id="prev" aria-label="Slide sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<span id="count"></span>
+<button id="next" aria-label="Slide berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<button id="fs" aria-label="Layar penuh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</nav>
+<script>
+(() => {
+  const deck = document.getElementById('deck');
+  const slides = [...deck.children];
+  const count = document.getElementById('count');
+  const bar = document.getElementById('bar');
+  let cur = -1;
+
+  function fit() {
+    const s = Math.min(innerWidth / 1920, innerHeight / 1080);
+    deck.style.transform = `scale(${s})`;
+    deck.style.left = (innerWidth - 1920 * s) / 2 + 'px';
+    deck.style.top = (innerHeight - 1080 * s) / 2 + 'px';
+  }
+
+  function show(i) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    if (i === cur) return;
+    if (cur >= 0) {
+      slides[cur].classList.remove('on');
+      slides[cur].querySelectorAll('video').forEach(v => v.pause());
+    }
+    cur = i;
+    slides[i].classList.add('on');
+    slides[i].querySelectorAll('video').forEach(v => { v.currentTime = 0; v.play().catch(() => {}); });
+    count.textContent = `${i + 1} / ${slides.length}`;
+    history.replaceState(null, '', '#/' + (i + 1));
+  }
+
+  const fromHash = () => { const m = location.hash.match(/^#\/(\d+)/); return m ? +m[1] - 1 : 0; };
+  addEventListener('hashchange', () => show(fromHash()));
+  addEventListener('resize', fit);
+
+  addEventListener('keydown', e => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const k = e.key;
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(k)) { show(cur + 1); e.preventDefault(); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(k)) { show(cur - 1); e.preventDefault(); }
+    else if (k === 'Home') show(0);
+    else if (k === 'End') show(slides.length - 1);
+    else if (k === 'f' || k === 'F') toggleFs();
+  });
+
+  let tx = null, ty = null;
+  addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+  addEventListener('touchend', e => {
+    if (tx === null) return;
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(cur + (dx < 0 ? 1 : -1));
+    tx = null;
+  });
+
+  deck.addEventListener('click', e => {
+    const v = e.target.closest('video');
+    if (v) v.paused ? v.play() : v.pause();
+  });
+
+  function toggleFs() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen?.();
+  }
+  document.getElementById('prev').onclick = () => show(cur - 1);
+  document.getElementById('next').onclick = () => show(cur + 1);
+  document.getElementById('fs').onclick = toggleFs;
+
+  let idle;
+  const wake = () => { bar.classList.remove('idle'); clearTimeout(idle); idle = setTimeout(() => bar.classList.add('idle'), 2500); };
+  ['mousemove', 'touchstart', 'keydown'].forEach(ev => addEventListener(ev, wake, { passive: true }));
+
+  fit(); show(fromHash()); wake();
+})();
+</script>
+</body>
+</html>
